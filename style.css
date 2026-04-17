@@ -1,0 +1,56 @@
+body {
+  background: linear-gradient(180deg, #f4f7fb 0%, #eef3f8 100%);
+  color: #223047;
+  min-height: 100vh;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #99baea, #003264);
+  color: #fff;
+}
+
+.tracking {
+  letter-spacing: 0.08em;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(34, 48, 71, 0.08);
+}
+
+.button-container .btn {
+  width: 150px;
+}
+
+.carousel-image {
+  height: 360px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+}
+
+.cookbook-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #e8f1ff;
+  color: #52b89b;
+}
+
+@media (max-width: 767.98px) {
+  .button-container .btn {
+    width: 100%;
+  }
+
+  .carousel-image {
+    height: 250px;
+  }
+}
